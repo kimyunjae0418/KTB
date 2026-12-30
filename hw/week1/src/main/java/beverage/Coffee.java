@@ -1,3 +1,5 @@
+package beverage;
+
 public class Coffee extends Beverage {
     private boolean iced;
     private int addShot = 0;

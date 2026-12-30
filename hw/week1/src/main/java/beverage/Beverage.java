@@ -1,3 +1,5 @@
+package beverage;
+
 public class Beverage {
     private String name;
     private int price;

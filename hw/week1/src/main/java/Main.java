@@ -1,3 +1,8 @@
+import beverage.Beverage;
+import beverage.Coffee;
+import beverage.Juice;
+import beverage.Tea;
+
 import java.util.*;
 
 public class Main {
@@ -86,7 +91,7 @@ public class Main {
                 System.out.println("샷을 얼마나 추가할지 횟수를 입력해주세요");
                 System.out.print("- 횟수 : ");
                 int shots = sc.nextInt();
-                Coffee coffee = (Coffee) selected; // 명시적 형변환(다운캐스팅) / Beverage 형태로 배열에 삽입됐기 때문에 Coffee 만의 메서드는 외부에서 호출이 불가했음
+                Coffee coffee = (Coffee) selected; // 명시적 형변환(다운캐스팅) / beverage.Beverage 형태로 배열에 삽입됐기 때문에 beverage.Coffee 만의 메서드는 외부에서 호출이 불가했음
                 coffee.setAddShot(shots);
             }
 
@@ -96,7 +101,7 @@ public class Main {
             System.out.print("- Y or N : ");
             String request = sc.next();
             if (request.equals("Y")){ // 만약 과일을 추가하겠다면
-                Juice juice = (Juice) selected; // 명시적 형변환(다운캐스팅) / Beverage 형태로 배열에 삽입됐기 때문에 Coffee 만의 메서드는 외부에서 호출이 불가했음
+                Juice juice = (Juice) selected; // 명시적 형변환(다운캐스팅) / beverage.Beverage 형태로 배열에 삽입됐기 때문에 beverage.Coffee 만의 메서드는 외부에서 호출이 불가했음
                 juice.setAddFruit(true);
             }
 

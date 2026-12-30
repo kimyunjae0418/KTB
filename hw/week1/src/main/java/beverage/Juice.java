@@ -1,4 +1,6 @@
-public class Juice extends Beverage{
+package beverage;
+
+public class Juice extends Beverage {
     private boolean addFruit = false;
 
     public Juice(String name, int price) {
