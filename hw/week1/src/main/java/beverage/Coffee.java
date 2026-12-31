@@ -21,12 +21,12 @@ public class Coffee extends Beverage {
 
     @Override
     public int calcPrice(){
-        if(getSize().equals("t")){
-            return addShot * 700 + this.getPrice();
-        } else if (getSize().equals("g")) {
-            return addShot * 700 + this.getPrice() + 500;
+        if(getSize().equals("T")){
+            return addShot * 500 + this.getPrice();
+        } else if (getSize().equals("G")) {
+            return addShot * 500 + this.getPrice() + 500;
         }else {
-            return addShot * 700 + this.getPrice() + 1000;
+            return addShot * 500 + this.getPrice() + 1000;
         }
 
     }

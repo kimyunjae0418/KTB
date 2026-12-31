@@ -19,18 +19,18 @@ public class Juice extends Beverage {
     public int calcPrice(){
         // 과일 추가했을 때
         if(addFruit){
-            if(getSize().equals("t")){
+            if(getSize().equals("T")){
                 return this.getPrice() + EXTRA_FRUIT;
-            } else if (getSize().equals("g")) {
+            } else if (getSize().equals("G")) {
                 return this.getPrice() + 500 + EXTRA_FRUIT;
             } else {
                 return this.getPrice() + 1000 + EXTRA_FRUIT;
             }
         }
         // 과일 추가 안했을 때
-        if(getSize().equals("t")){
+        if(getSize().equals("T")){
             return this.getPrice();
-        } else if (getSize().equals("g")) {
+        } else if (getSize().equals("G")) {
             return this.getPrice() + 500;
         }
         return this.getPrice() + 1000;

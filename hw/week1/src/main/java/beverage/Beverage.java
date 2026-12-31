@@ -7,9 +7,9 @@ public class Beverage {
 
     // 가격 계산
     public int calcPrice(){
-        if(size.equals("t")){
+        if(size.equals("T")){
             return price;
-        } else if (size.equals("g")) {
+        } else if (size.equals("G")) {
             return price + 500;
         }else {
             return price + 1000;
