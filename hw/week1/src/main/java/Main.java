@@ -57,10 +57,10 @@ public class Main {
         //3, 아이스인지 핫인지
         if(!(selected instanceof Juice)){
             System.out.println("===================================");
-            System.out.println("아이스로 하시겠습니까, 핫으로 하시겠습니까?");
-            System.out.print("- 아이스 or 핫 : ");
+            System.out.println("ICE로 하시겠습니까, HOT으로 하시겠습니까?");
+            System.out.print("- ICE or HOT : ");
             String temperature = sc.next();
-            if(temperature.equals("아이스")){
+            if(temperature.equals("ICE")){
                 if(selected instanceof Coffee){
                     Coffee coffee = (Coffee) selected;
                     coffee.setIced(true);
@@ -75,7 +75,7 @@ public class Main {
         //4. 사이즈 선택
         System.out.println("===================================");
         System.out.println("사이즈를 선택해주세요 - Tall, Grande, Venti");
-        System.out.print("- t or g or v : ");
+        System.out.print("- T or G or V : ");
         String size = sc.next();
         selected.setSize(size);
 
@@ -101,7 +101,7 @@ public class Main {
             System.out.print("- Y or N : ");
             String request = sc.next();
             if (request.equals("Y")){ // 만약 과일을 추가하겠다면
-                Juice juice = (Juice) selected; // 명시적 형변환(다운캐스팅) / beverage.Beverage 형태로 배열에 삽입됐기 때문에 beverage.Coffee 만의 메서드는 외부에서 호출이 불가했음
+                Juice juice = (Juice) selected; // 명시적 형변환(다운캐스팅) / beverage.Beverage 형태로 배열에 삽입됐기 때문에 beverage.Juice 만의 메서드는 외부에서 호출이 불가했음
                 juice.setAddFruit(true);
             }
 

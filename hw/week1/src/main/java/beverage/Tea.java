@@ -17,12 +17,12 @@ public class Tea extends Beverage {
         System.out.println("<주문하신 매뉴 영수증입니다>");
         System.out.println("매뉴명 : " + this.getName());
         if(this.iced){
-            System.out.println("아이스/핫 : 아이스");
+            System.out.println("ICE/HOT : ICE");
         }else {
-            System.out.println("아이스/핫 : 핫");
+            System.out.println("ICE/HOT : HOT");
         }
         System.out.println("사이즈 : " + this.getSize());
-        System.out.println("가격 : " + calcPrice());
+        System.out.println("가격 : " + calcPrice() + "원");
     }
 
 }

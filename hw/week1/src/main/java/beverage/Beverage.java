@@ -23,7 +23,7 @@ public class Beverage {
         System.out.println("<주문하신 매뉴 영수증입니다>");
         System.out.println("매뉴명 : " + this.name);
         System.out.println("사이즈 : " + this.size);
-        System.out.println("가격 : " + calcPrice());
+        System.out.println("가격 : " + calcPrice() + "원");
     }
 
     // getter, setter
