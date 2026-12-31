@@ -80,12 +80,13 @@ public class Main {
         selected.setSize(size);
 
         //5. 옵션 선택
-        //String menuType = beverages.get(chooseMenu-1).getClass().getSimpleName(); // .getClass().getSimpleName() 해당 인스턴스의 자료형을 String 자료형으로 받을 수 있는 메서드 형태
+        //String menuType = beverages.get(chooseMenu-1).getClass().getSimpleName(); // .getClass().getSimpleName() 해당 인스턴스의 자료형을 String 자료형으로 받을 수 있는 메서드 형태 X => instanceof 사용하는게
         if(selected instanceof Coffee){ // 안에 클래스에 따라서 분기 하도록 할 것. 클래스 반환 메서드 찾을 것
             System.out.println("===================================");
             System.out.println("샷을 추가하시겠습니까?"); // Y, N 분기하고 여기서 Y 하면 몇 샷 넣을 건지 물어보고 영수증 정보 넣기
             System.out.print("- Y or N : ");
             String request = sc.next();
+
             if (request.equals("Y")){ // 만약 샷을 추가하겠다면
                 System.out.println("===================================");
                 System.out.println("샷을 얼마나 추가할지 횟수를 입력해주세요");
@@ -106,8 +107,6 @@ public class Main {
             }
 
         }
-
         selected.bill();
-
     }
 }
